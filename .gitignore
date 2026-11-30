@@ -1,0 +1,21 @@
+# ── Xcode ─────────────────────────────────────────────────────────
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.xcresult
+*.moved-aside
+
+# ── Swift Package Manager ─────────────────────────────────────────
+.build/
+.swiftpm/
+# Package.resolved is committed on purpose: it pins exact dependency
+# versions, so every machine and CI build uses the same ones.
+
+# ── Build artefacts ───────────────────────────────────────────────
+build/
+*.ipa
+*.dSYM
+*.dSYM.zip
+
+# ── Private notes: stay on this machine ───────────────────────────
+private/
