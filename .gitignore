@@ -14,8 +14,6 @@ xcuserdata/
 # ── Swift Package Manager ─────────────────────────────────────────
 .build/
 .swiftpm/
-# Package.resolved is committed on purpose: it pins exact dependency
-# versions, so every machine and CI build uses the same ones.
 
 # ── Build artefacts ───────────────────────────────────────────────
 build/
@@ -23,5 +21,26 @@ build/
 *.dSYM
 *.dSYM.zip
 
+# ── Secrets: never commit ─────────────────────────────────────────
+.env
+.env.*
+!.env.example
+*.p8
+*.p12
+*.cer
+*.mobileprovision
+*service-account*.json
+.runtimeconfig.json
+firebase/functions/.secret.local
+
 # ── Private notes: stay on this machine ───────────────────────────
 private/
+
+# ── Editors and agents ────────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.claude/settings.local.json
+.worktrees/
